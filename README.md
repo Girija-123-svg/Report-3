@@ -1,0 +1,1 @@
+In this task, I set up and tested firewall rules to block and allow certain network connections. This showed how a firewall can help keep a computer safe by controlling which traffic is allowed and which is blocked
